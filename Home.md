@@ -1,9 +1,8 @@
- 
-![image](https://github.com/user-attachments/assets/e2400aa0-93bb-4fe4-99a3-fed46d63ee35)
 # Error 101: Face Detection Initialization Failure
 
 ## Visual Reference
-![Error 101: Initialization Failure](./error-face-detection-init-fail.png)
+![image](https://github.com/user-attachments/assets/67016974-04b2-4371-8475-623e72e7ccfe)
+
 
 ## Technical Specifications
 | Attribute       | Value                          |
