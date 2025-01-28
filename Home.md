@@ -72,13 +72,4 @@ Add to your `_Sidebar.md`:
 [[Opera GX Setup]]
 ```
 
----
-
-This structure provides:
-1. Visual error reference
-2. Technical debugging steps
-3. Browser-specific solutions
-4. Interactive workflow diagram
-5. Code snippets for quick fixes
-
-Would you like me to create companion pages for other errors?
+ 
